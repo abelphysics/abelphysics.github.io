@@ -365,11 +365,9 @@ p {
 
 
 
-
 /* Animated background */
 html {
   min-height: 100%;
-
   background: linear-gradient(
     -45deg,
     #ffffff,
@@ -377,7 +375,6 @@ html {
     #e9d5ff,
     #ccfbf1
   );
-
   background-size: 300% 300%;
   background-attachment: fixed;
   animation: animated-background 10s ease infinite;
@@ -402,6 +399,8 @@ body {
   }
 }
 
-body {
-  background: pink !important;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    animation: none;
+  }
 }
