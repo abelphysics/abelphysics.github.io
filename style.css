@@ -401,3 +401,7 @@ body {
     background-position: 100% 50%;
   }
 }
+
+body {
+  background: pink !important;
+}
