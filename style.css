@@ -354,3 +354,58 @@ p {
     font-size: 18px;
   }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Animated background */
+body {
+  background: linear-gradient(
+    -45deg,
+    #ffffff,
+    #e5f0f7,
+    #eee9f7,
+    #e5f3ef,
+    #ffffff
+  );
+
+  background-size: 400% 400%;
+  animation: gradient-background 30s ease infinite;
+}
+
+@keyframes gradient-background {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Translucent header and footer */
+.site-header,
+.site-footer {
+  background-color: rgba(255, 255, 255, 0.65);
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  body {
+    animation: none;
+  }
+}
